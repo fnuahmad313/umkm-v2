@@ -17,7 +17,7 @@ RUN npm install
 COPY . .
 
 # 5. Generate Prisma Client
-RUN DATABASE_URL="postgresql://dummy:dummy@localhost:5432/dummy" npx prisma generate
+RUN DATABASE_URL="postgresql://postgres:IbYHEVREWDOwMoxwwzzeulKXWJXRPuAT@postgres.railway.internal:5432/railway" npx prisma generate
 
 # 6. Compile TypeScript ke JavaScript
 RUN npm run build
